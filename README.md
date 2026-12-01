@@ -25,10 +25,11 @@ The publisher shown in the Windows file properties is Daetis. That name is not t
 | | |
 | --- | --- |
 | File | `AEGIS_1.1.0_universal.dmg` |
-| Latest release tag | `v1.1.0-6ff2de7` (file unchanged from `v1.1.0-e5fbd79`) |
-| SHA-256 | `5c83dafd9eddbd5317a1ca4da06a3d5e519257ebb5f6ed5e11087f9b501b351c` |
+| Latest release tag | `v1.1.0-6ff2de7` |
+| Source revision | `6ff2de74ea3c8ba206f76a4724203d6119a83607` |
+| SHA-256 | `57e4bcbf89f528b85bd1c8114dcc80f2a799781fc49fe1ba5e9a19b375663b99` |
 | Requirements | macOS 11 or later, Intel and Apple Silicon (universal binary) |
-| Signature | Developer ID Application, notarized and stapled by Apple |
+| Signature | Developer ID Application DAETIS OU (87F76592SQ), notarized by Apple |
 
 This is the same online-only Verdandi client as the Windows installer. Open the `.dmg`, copy `AEGIS.app` to Applications, and open it.
 
